@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
   <head>
@@ -6,35 +7,28 @@
     <link rel="stylesheet" href="./style.css" />
     <title>Lumina Creative</title>
   </head>
-  <body>
-    <h1>Lumina Creative</h1>
 
+  <body>
     <div class="form-container">
-      <form name="contact" netlify>
+      <h1>Lumina Creative</h1>
+
+      <form name="contact" netlify class="form">
         <p>
-          <label for="name"
-            >Name
-            <input type="text" placeholder="Name" name="name" />
-          </label>
+          <label for="name">Name</label>
+          <input type="text" id="name" placeholder="Name" name="name" />
         </p>
 
         <p>
-          <label for="name"
-            >Email
-            <input type="text" placeholder="Email Address" name="email" />
-          </label>
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="Email Address" name="email" />
         </p>
 
         <p>
           <label for="message">Message</label>
-          <input
-            type="text"
-            placeholder="Type your message here...."
-            name="message"
-          />
+          <textarea name="message" id="message" placeholder="Type your message here.."></textarea>
         </p>
 
-        <input type="submit" value="send" />
+        <input type="submit" value="Submit" />
       </form>
     </div>
   </body>
